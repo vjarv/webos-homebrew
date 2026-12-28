@@ -1,0 +1,14 @@
+{
+  "id": "io.github.vjarv.mazerun",
+  "title": "Maze22",
+  "iconUri": "https://raw.githubusercontent.com/vjarv/webos-homebrew/catalog/maze22.png",
+  "version": "1.4.0",
+  "type": "web",
+  "appDescription": "Escape the maze while evading a hunter. Includes a full-screen jump scare and sound.",
+  "rootRequired": false,
+  "ipkUrl": "https://raw.githubusercontent.com/vjarv/webos-homebrew/catalog/io.github.vjarv.mazerun_1.4.0_all.ipk",
+  "ipkHash": {
+    "sha256": "f146364f4183358df5db769f54a9e7b0ad442b10125764513894e64085c3f502"
+  },
+  "ipkSize": 2571120
+}

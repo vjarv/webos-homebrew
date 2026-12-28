@@ -1,2 +1,11 @@
-# webos-homebrew
-LG webOS Homebrew Channel catalog for Maze22
+# Maze22 for LG webOS
+
+Open Homebrew Channel → Settings → Add repository and enter the following URL.
+
+```
+https://raw.githubusercontent.com/vjarv/webos-homebrew/catalog/apps.json
+```
+
+Select Maze22 in the catalog. Use the remote arrows to navigate, OK for the map and Back to pause. Catching the player triggers a full-screen jump scare with sound. OK or Back skips it.
+
+The live feed follows the catalog branch. Keep this branch when merging changes.
