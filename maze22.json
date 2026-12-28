@@ -4,7 +4,7 @@
   "iconUri": "https://raw.githubusercontent.com/vjarv/webos-homebrew/catalog/maze22.png",
   "version": "1.4.0",
   "type": "web",
-  "appDescription": "Escape the maze while evading a hunter. Includes a full-screen jump scare and sound.",
+  "appDescription": "Maze22 uses artwork from Microsoft Windows. All rights to that artwork belong to Microsoft. Sound clips from niilo22.fi. Escape the maze while evading a hunter. Includes a full-screen jump scare and sound.",
   "rootRequired": false,
   "ipkUrl": "https://raw.githubusercontent.com/vjarv/webos-homebrew/catalog/io.github.vjarv.mazerun_1.4.0_all.ipk",
   "ipkHash": {
