@@ -1,0 +1,58 @@
+{
+  "paging": {
+    "page": 1,
+    "count": 2,
+    "maxPage": 1,
+    "itemsTotal": 2,
+    "prevUrl": null,
+    "nextUrl": null
+  },
+  "packages": [
+    {
+      "id": "io.github.vjarv.mazerun",
+      "title": "Maze22",
+      "iconUri": "https://raw.githubusercontent.com/vjarv/webos-homebrew/catalog/maze22.png",
+      "manifest": {
+        "id": "io.github.vjarv.mazerun",
+        "title": "Maze22",
+        "iconUri": "https://raw.githubusercontent.com/vjarv/webos-homebrew/catalog/maze22.png",
+        "version": "1.4.0",
+        "type": "web",
+        "appDescription": "Maze22 uses artwork from Microsoft Windows. All rights to that artwork belong to Microsoft. Sound clips from niilo22.fi. Escape the maze while evading a hunter. Includes a full-screen jump scare and sound.",
+        "rootRequired": false,
+        "ipkUrl": "https://raw.githubusercontent.com/vjarv/webos-homebrew/catalog/io.github.vjarv.mazerun_1.4.0_all.ipk",
+        "ipkHash": {
+          "sha256": "f146364f4183358df5db769f54a9e7b0ad442b10125764513894e64085c3f502"
+        },
+        "ipkSize": 2571120
+      },
+      "manifestUrl": "https://raw.githubusercontent.com/vjarv/webos-homebrew/catalog/maze22.json",
+      "category": "game",
+      "pool": "main",
+      "shortDescription": "Maze22 uses artwork from Microsoft Windows. All rights to that artwork belong to Microsoft. Sound clips from niilo22.fi. Escape the maze while evading a hunter. Includes a full-screen jump scare and sound."
+    },
+    {
+      "id": "io.github.vjarv.ssmaze",
+      "title": "3D Maze Screensaver",
+      "iconUri": "https://repo.potkotus.fi/ssmaze.png",
+      "manifest": {
+        "id": "io.github.vjarv.ssmaze",
+        "title": "3D Maze Screensaver",
+        "iconUri": "https://repo.potkotus.fi/ssmaze.png",
+        "version": "1.0.0",
+        "type": "web",
+        "rootRequired": true,
+        "appDescription": "3D Maze uses artwork from Microsoft Windows. All rights to that artwork belong to Microsoft. Requires Glasshouse and a rooted TV. Launch once to add 3D Maze, then select it under Glasshouse → Screensaver. The current default stays unchanged.",
+        "ipkUrl": "https://repo.potkotus.fi/io.github.vjarv.ssmaze_1.0.0_all.ipk",
+        "ipkHash": {
+          "sha256": "795e83a772dd207b834aa7368f130bc2ef82c27c65b167e1f4d0e69aae28f214"
+        },
+        "ipkSize": 249516
+      },
+      "manifestUrl": "https://repo.potkotus.fi/ssmaze.json",
+      "category": "utility",
+      "pool": "main",
+      "shortDescription": "3D Maze uses artwork from Microsoft Windows. All rights to that artwork belong to Microsoft. Requires Glasshouse and a rooted TV. Launch once to add 3D Maze, then select it under Glasshouse → Screensaver. The current default stays unchanged."
+    }
+  ]
+}

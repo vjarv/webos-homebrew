@@ -1,0 +1,14 @@
+{
+  "id": "io.github.vjarv.ssmaze",
+  "title": "3D Maze Screensaver",
+  "iconUri": "https://repo.potkotus.fi/ssmaze.png",
+  "version": "1.0.0",
+  "type": "web",
+  "rootRequired": true,
+  "appDescription": "3D Maze uses artwork from Microsoft Windows. All rights to that artwork belong to Microsoft. Requires Glasshouse and a rooted TV. Launch once to add 3D Maze, then select it under Glasshouse → Screensaver. The current default stays unchanged.",
+  "ipkUrl": "https://repo.potkotus.fi/io.github.vjarv.ssmaze_1.0.0_all.ipk",
+  "ipkHash": {
+    "sha256": "795e83a772dd207b834aa7368f130bc2ef82c27c65b167e1f4d0e69aae28f214"
+  },
+  "ipkSize": 249516
+}
